@@ -1,20 +1,20 @@
 Current Features:  
-Player  
-Weapons (primary effects)  
-Weapon selection  
-Enemies  
+* Player  
+* Weapons (primary effects)  
+* Weapon selection  
+* Enemies  
   
 Current Weapons:  
-Sword  
-Shield  
-Gun  
-Flame thrower  
+* Sword  
+* Shield  
+* Gun  
+* Flame thrower  
   
   
   
 To add:  
-Players take damage*  
-secondary weapon effects  
-prevent enemies from spawning inside player*  
+* Players take damage*  
+* secondary weapon effects  
+* prevent enemies from spawning inside player*  
   
-*- to-do for next release
+*- to-do before next release.
