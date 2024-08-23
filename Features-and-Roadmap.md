@@ -13,6 +13,8 @@ Flame thrower
   
   
 To add:  
-Players take damage  
+Players take damage*  
 secondary weapon effects  
-prevent enemies from spawning inside player  
+prevent enemies from spawning inside player*  
+  
+*to-do for next release
