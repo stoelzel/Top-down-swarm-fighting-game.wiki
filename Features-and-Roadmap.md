@@ -17,4 +17,4 @@ Players take damage*
 secondary weapon effects  
 prevent enemies from spawning inside player*  
   
-*to-do for next release
+*- to-do for next release
